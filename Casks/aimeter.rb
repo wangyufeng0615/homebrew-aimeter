@@ -1,6 +1,6 @@
 cask "aimeter" do
-  version "0.3.13"
-  sha256 "421e8e5923570e11cec40bc03fdfbb4c390d749d936061bcff8c277dd48d9564"
+  version "0.3.14"
+  sha256 "5abff004059a10bcfb579497d130ebea39df4a455365786d29fc6248dc207b8d"
 
   url "https://github.com/wangyufeng0615/aimeter/releases/download/v#{version}/aimeter.zip"
   name "aimeter"
